@@ -4,16 +4,19 @@
     <title>HorongHorong Updates</title>
     <link>https://jungjihyuk.github.io/horong-horong/updates/appcast.xml</link>
     <description>Update feed for direct distribution builds.</description>
+    <!-- 호롱호롱은 Lantern 으로 이름을 바꿨다. 0.3.3 은 서명 키가 달라 앱 안에서 바로 설치할 수 없으므로
+         설치 파일(enclosure) 없는 안내 항목만 둔다. Sparkle 은 이를 «자세히 보기» 안내 창으로 보여 준다. -->
     <item>
-      <title>Version 0.3.3</title>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
-      <pubDate>Thu, 10 Sep 2026 16:15:53 +0000</pubDate>
-      <enclosure
-        url="https://github.com/Jungjihyuk/horong-horong/releases/download/v0.3.3/HorongHorong-0.3.3.zip"
-        sparkle:edSignature="SUyslCyzVYWXdMIKjHKzVMsskjjEgX7g9VoAPrcJHEJ5ZNo/4PTButzoM1qqoOWE/OhMgfgpDMqjTpuIIyEzBA=="
-        length="63033733"
-        type="application/octet-stream" />
+      <title>Lantern으로 이름이 바뀌었습니다</title>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>Lantern 1.0</sparkle:shortVersionString>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <link>https://github.com/Jungjihyuk/horong-horong/releases/latest</link>
+      <description><![CDATA[
+        <h2>호롱호롱이 Lantern으로 바뀌었습니다</h2>
+        <p>이 버전은 앱 안에서 바로 업데이트할 수 없습니다. «자세히 보기»를 눌러 릴리스 페이지에서 <b>Lantern-&lt;버전&gt;.dmg</b>를 받아 설치해 주세요.</p>
+        <p>호롱호롱을 종료한 뒤 Lantern을 처음 실행하면 기록과 설정을 자동으로 가져옵니다. 원본은 그대로 남습니다.</p>
+      ]]></description>
     </item>
   </channel>
 </rss>
