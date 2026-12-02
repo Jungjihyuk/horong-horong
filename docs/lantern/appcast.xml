@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Lantern Updates</title>
+    <link>https://jungjihyuk.github.io/horong-horong/lantern/appcast.xml</link>
+    <description>Update feed for direct distribution builds.</description>
+    <item>
+      <title>Version 1.0.0</title>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <pubDate>Wed, 02 Dec 2026 05:30:18 +0000</pubDate>
+      <enclosure
+        url="https://github.com/Jungjihyuk/horong-horong/releases/download/v1.0.0/Lantern-1.0.0.zip"
+        sparkle:edSignature="inmBRQXpfud4SfCWvoifpJ4REC0RR8vCqaU4gubmo3f/kL317r/T7NpXg/He9culSuHLyNk5ECOUd95OqJ5SCQ=="
+        length="84098166"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
