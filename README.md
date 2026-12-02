@@ -23,6 +23,10 @@
 
 </div>
 
+> [!IMPORTANT]
+> **호롱호롱은 이제 Lantern입니다.** 새 버전은 [Releases](https://github.com/Jungjihyuk/horong-horong/releases/latest)에서 `Lantern-<버전>.dmg`로 받을 수 있습니다.
+> 호롱호롱 0.3.3 이하는 앱 안의 업데이트로 넘어올 수 없으니 DMG로 새로 설치해 주세요. 호롱호롱을 종료한 뒤 Lantern을 처음 실행하면 기록과 설정을 자동으로 가져옵니다.
+
 ---
 
 
