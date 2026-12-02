@@ -23,6 +23,10 @@ Like a horong gathers and shelters its light, this app helps hold scattered $\co
 
 </div>
 
+> [!IMPORTANT]
+> **HorongHorong is now Lantern.** Download `Lantern-<version>.dmg` from [Releases](https://github.com/Jungjihyuk/horong-horong/releases/latest).
+> HorongHorong 0.3.3 and earlier can't update in place — install the DMG instead. Quit HorongHorong first; Lantern imports your records and settings on its first launch.
+
 ---
 
 <div align="center">
