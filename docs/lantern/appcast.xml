@@ -5,14 +5,14 @@
     <link>https://jungjihyuk.github.io/horong-horong/lantern/appcast.xml</link>
     <description>Update feed for direct distribution builds.</description>
     <item>
-      <title>Version 1.0.4</title>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-      <pubDate>Wed, 02 Dec 2026 09:52:02 +0000</pubDate>
+      <title>Version 1.0.6</title>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.0.6</sparkle:shortVersionString>
+      <pubDate>Tue, 08 Dec 2026 08:02:06 +0000</pubDate>
       <enclosure
-        url="https://github.com/Jungjihyuk/horong-horong/releases/download/v1.0.4/Lantern-1.0.4.zip"
-        sparkle:edSignature="PTx9KKchMcmxJ7zYW0BvOjfR4Rv/G7WOOiWizVEGoe+pX7et16/8Ay5nfztAiIDnNId1o7oOzr/Vk1/rQpxDCQ=="
-        length="84215752"
+        url="https://github.com/Jungjihyuk/horong-horong/releases/download/v1.0.6/Lantern-1.0.6.zip"
+        sparkle:edSignature="bdq+PVILwQWo0kLi9f8YfIAHKrzyoVDT385Dvdus8KMcWqqWCvU1SJwkJznE+TPmpc3jtLbWVZi/H9SNDImrCA=="
+        length="85236602"
         type="application/octet-stream" />
     </item>
   </channel>
